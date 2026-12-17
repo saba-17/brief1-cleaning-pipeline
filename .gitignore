@@ -1,0 +1,8 @@
+# Raw and cleaned data are rebuilt by run_pipeline.py, so they are not stored here.
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+__pycache__/
+*.pyc
+.venv/

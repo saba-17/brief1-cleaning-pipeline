@@ -1,0 +1,38 @@
+{
+  "before": {
+    "stage": "before",
+    "rows": 1048575,
+    "columns": 26,
+    "fully_blank_rows": 464051,
+    "fully_empty_columns": 5,
+    "missing_cells_in_non_blank_rows": 3409102,
+    "missing_cell_pct_in_non_blank_rows": 22.43,
+    "duplicate_rows_ignoring_item_id": 194,
+    "distinct_status_values": 17,
+    "distinct_payment_values": 18,
+    "distinct_category_values": 17,
+    "distinct_commission_codes": 7228,
+    "test_order_rows": 1777,
+    "date_formats_in_use": 4,
+    "sku_with_extra_spaces": 4260
+  },
+  "after": {
+    "stage": "after",
+    "rows": 582553,
+    "columns": 24,
+    "fully_blank_rows": 0,
+    "fully_empty_columns": 0,
+    "missing_cells_in_non_blank_rows": 474324,
+    "missing_cell_pct_in_non_blank_rows": 3.39,
+    "duplicate_rows_ignoring_item_id": 0,
+    "distinct_status_values": 15,
+    "distinct_payment_values": 18,
+    "distinct_category_values": 16,
+    "distinct_commission_codes": 5794,
+    "test_order_rows": 0,
+    "date_formats_in_use": 1,
+    "sku_with_extra_spaces": 0,
+    "status_groups": 5,
+    "payment_groups": 6
+  }
+}
